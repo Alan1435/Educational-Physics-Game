@@ -24,8 +24,7 @@ Getting a car past each obstacle gives players an intuitive feel for gravity, fr
 
 Players can experiment with what they've learned in an open building area and see the results right away.
 
-| ![Building area with parts to choose from](images/BuildS.png) | ![A car being built](images/Build.png) |
-|---|---|
+<img src="images/BuildS.png" width="49%" alt="Building area with parts to choose from"> <img src="images/Build.png" width="49%" alt="A car being built">
 
 ## Challenge levels
 
