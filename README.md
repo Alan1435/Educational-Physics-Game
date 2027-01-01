@@ -1,29 +1,62 @@
-# TinkerTrails
+# Educational-Physics-Game
 
-A puzzle game that teaches kids physics by letting them build cars, crash them and try again.
+![Logo](images/Logo.png)
 
-![Building a car from blocks, wheels and rockets, then driving it through levels](images/gameplay.gif)
+Tinker Trails is a 2d level-based puzzle game. Players are tasked with building cars to traverse different terrains, and each level requires players to utilize a variety of physics concepts in order to get their car to the end.
 
-### [Play it in your browser](https://alan1435.itch.io/tinkertrails) · [Watch the trailer](images/gameTrailer.mp4)
+## Quick Preview of TinkerTrails
 
-You're stranded on an island with a pile of parts. Each level gives you a few, such as wood, wheels, batteries and rockets, and you have to build something that reaches the end.
+You can watch the demo video [here](images/gameTrailer.mp4).
 
-## How it teaches
 
-- **Try first, explain later.** Players experiment freely, and the game explains the idea behind the level with short illustrated notes.
-- **Failing is quick.** One click resets the level, so kids can test an idea, change it and try again.
-- **One idea at a time.** Levels introduce concepts such as gravity, friction, acceleration and center of gravity.
+## Try our game live online
+Here is a link to my game: <a href="https://alan1435.itch.io/tinkertrails" style="color: red;">Tinker Trails</a>
 
-| Build | Learn |
-|---|---|
-| ![Building a car with wood, wheels, a weight and a battery](images/Build.png) | ![Note explaining center of gravity](images/Physics1.png) |
 
-We designed it for grades 2 to 5, mainly 4 and 5, around two Next Generation Science Standards: PS2.A (Forces and Motion) and ETS1.A (Defining Engineering Problems). We also took it to a school event, where kids got to play it.
 
-## How it's built
+<h1>Press Release</h1>
 
-**Unity 2022.3.19f1 and C#**, using Unity's 2D physics. To open the project, load the folder in Unity and start with `Assets/Scenes/Levels/Start Menu.unity`.
+Tinker Trials: An Exciting New Way to Teach Physics to Children
+How Games Can Help Empower STEM Learning
 
-## Team
+Middletown, Connecticut (May 7, 2024) - We desined a new game to help teach kids physics concepts in an exciting and fun way to help remedy declining test scores in STEM. Stranded on an island, you must construct vehicles using a variety of parts to solve puzzles and complete levels that will both intuitively and explicitly teach an understanding of physics. We utilize an iterative problem-solving approach where students are given space to make mistakes and rapidly iterate on them, providing explanations when they win.
 
-Made by a student team at Wesleyan University, December 2023 to May 2024. Alan Zhang led development.
+The National Center for Education Statistics found that U.S. 4th graders ranked 15th out of 64 participating countries in math scores, and, in an older study, the Pew Research Center found that U.S. Students ranked 12th out of 37 OECD countries in science. We aim to combat this decline by providing a fun and engaging learning tool for teachers and students so that the groups most in need of help can receive it. Our focus is on 2nd through 5th graders, but primarily 4th and 5th. 
+
+We adhere to the NGSS (Next Generation Science Standards), supplementing and focusing on the NGSS PS2.A: Forces and Motion and NGSS ETS1.A: Defining and Delimiting Engineering Problems standards.
+
+To help us in our mission, watch our game trailer or play our build. With your help, we can help offset these negative trends in STEM learning.
+
+
+## Game and Learning Objectives
+Players avoid obstacles along the way, while trying to ensure the car has motion to get to specific locations. This allow our young players to gain intuitive understanding of physics like the notion of Gravity, Friction, and Acceleration. 
+
+![Physics1](images/Physics1.png)
+
+
+## Free Form Building Ground
+We presents advaced and freeform building grounds for the cars so our players could experiment with what they learned and recieve immediate feedback of the reuslt. 
+
+
+![BuildS](images/BuildS.png)
+![Build](images/Build.png)
+
+
+
+## Challange Levels
+Each level gets harder and new concepts are presented to our young players, while new puzzles are awating to be solved. 
+![GameOver](images/GameOver.png)
+
+
+# Audience Reception
+
+Kids loved it!!!
+
+![A1](images/A1.png)
+![A2](images/A2.png)
+
+
+
+
+
+
